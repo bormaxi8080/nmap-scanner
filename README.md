@@ -32,3 +32,7 @@ This is a domain list scanner to find exploited vulnerabilities used NMap utilit
 ## Search exploitable vulnerabilities:
 
 > grep "EXPLOIT" ./output/*.txt
+
+## License
+
+The [BSD 3-Clause License](LICENSE) covers the original shell scripts. Nmap, external scripts and their databases retain their respective licenses.
